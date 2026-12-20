@@ -26,3 +26,29 @@ In Progress
 
 ## Author
 Rao Ferguson
+
+## Key Findings
+
+- Analyzed 20 healthcare employee records.
+- Total payroll: $25,585.
+- Total overtime hours: 85.
+- Long-Term Care recorded the highest overtime hours at 44.
+- Rehabilitation recorded 21 overtime hours.
+- Memory Care recorded 20 overtime hours.
+
+## Business Recommendations
+
+- Review staffing levels in Long-Term Care.
+- Monitor overtime expenses across departments.
+- Evaluate employee scheduling to reduce unnecessary overtime.
+- Use data-driven reporting to support workforce planning.
+
+## Skills Demonstrated
+
+- Microsoft Excel
+- SQL and SQLite
+- Data cleaning and validation
+- Payroll analysis
+- Healthcare workforce analytics
+- Operational decision-making
+- GitHub documentation
