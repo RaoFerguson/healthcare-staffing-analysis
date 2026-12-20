@@ -1,0 +1,22 @@
+﻿Employee ID,Employee Name ,Job Title ,Department ,Shift,Scheduled Hours,Actual Hours,Hourly Rate,Regular Hours,Overtime Hours, Regular Pay,Overtime Pay,Total Pay
+E001,Ashley Smith,CNA,Long-Term Care,Day,40,48,23,40,8,920,276,1196
+E002,James Brown,RN,Rehabilitation,Night,36,42,38,40,2,1520,114,1634
+E003,Maria Davis,LPN,Long-Term Care,Day,40,40,28,40,0,1120,0,1120
+E004,Kevin Wilson,CNA,Memory Care,Night,40,52,22,40,12,880,396,1276
+E005,Sarah Johnson,RN,Rehabilitation,Day,36,36,40,36,0,1440,0,1440
+E006,Jessica Moore,CNA,Long-Term Care,Evening,40,44,21,40,4,840,126,966
+E007,Michael Taylor,LPN,Memory Care,Night,40,46,29,40,6,1160,261,1421
+E008,Amanda Clark,CNA,Rehabilitation,Day,36,36,23,36,0,828,0,828
+E009,Daniel Lewis,RN,Long-Term Care,Night,36,48,39,40,8,1560,468,2028
+E010,Nicole Walker,CNA,Memory Care,Evening,40,40,22,40,0,880,0,880
+E011,Brian Hall,LPN,Rehabilitation,Day,40,45,28,40,5,1120,210,1330
+E012,Stephanie Allen,CNA,Long-Term Care,Night,40,56,23,40,16,920,552,1472
+E013,David Young,RN,Memory Care,Day,36,40,38,40,0,1520,0,1520
+E014,Rachel King,CNA,Rehabilitation,Evening,40,38,21,38,0,798,0,798
+E015,Chris Wright,LPN,Long-Term Care,Night,40,48,30,40,8,1200,360,1560
+E016,Lauren Scott,CNA,Memory Care,Day,36,42,22,40,2,880,66,946
+E017,Anthony Green,RN,Rehabilitation,Night,36,44,41,40,4,1640,246,1886
+E018,Michelle Adams,CNA,Long-Term Care,Evening,40,40,23,40,0,920,0,920
+E019,Robert Baker,LPN,Memory Care,Day,40,36,29,36,0,1044,0,1044
+E020,Brittany Nelson,CNA,Rehabilitation,Night,40,50,24,40,10,960,360,1320
+Total,,,,,772,871,,786,85,22150,3435,25585
